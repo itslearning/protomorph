@@ -4384,7 +4384,7 @@ const RAW_RUNTIME_STATE =
           ["rollup", "npm:4.59.0"],\
           ["serialize-javascript", "npm:6.0.2"],\
           ["smob", "npm:1.4.1"],\
-          ["terser", "npm:5.25.0"]\
+          ["terser", "npm:5.51.4"]\
         ],\
         "packagePeers": [\
           "@types/rollup",\
@@ -5012,6 +5012,13 @@ const RAW_RUNTIME_STATE =
         "packageLocation": "./.yarn/cache/acorn-npm-8.11.2-a470f49bb6-a3ed76c761.zip/node_modules/acorn/",\
         "packageDependencies": [\
           ["acorn", "npm:8.11.2"]\
+        ],\
+        "linkType": "HARD"\
+      }],\
+      ["npm:8.19.0", {\
+        "packageLocation": "./.yarn/cache/acorn-npm-8.19.0-a435c6c413-21007e0ca6.zip/node_modules/acorn/",\
+        "packageDependencies": [\
+          ["acorn", "npm:8.19.0"]\
         ],\
         "linkType": "HARD"\
       }],\
@@ -12088,12 +12095,12 @@ const RAW_RUNTIME_STATE =
       }]\
     ]],\
     ["terser", [\
-      ["npm:5.25.0", {\
-        "packageLocation": "./.yarn/cache/terser-npm-5.25.0-e971f78d43-439a5128df.zip/node_modules/terser/",\
+      ["npm:5.51.4", {\
+        "packageLocation": "./.yarn/cache/terser-npm-5.51.4-97eedc3171-eae8fe3d3c.zip/node_modules/terser/",\
         "packageDependencies": [\
-          ["terser", "npm:5.25.0"],\
+          ["terser", "npm:5.51.4"],\
           ["@jridgewell/source-map", "npm:0.3.5"],\
-          ["acorn", "npm:8.11.2"],\
+          ["acorn", "npm:8.19.0"],\
           ["commander", "npm:2.20.3"],\
           ["source-map-support", "npm:0.5.21"]\
         ],\
