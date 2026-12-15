@@ -6208,7 +6208,7 @@ const RAW_RUNTIME_STATE =
         "packageDependencies": [\
           ["css-tree", "npm:2.3.1"],\
           ["mdn-data", "npm:2.0.30"],\
-          ["source-map-js", "npm:1.0.2"]\
+          ["source-map-js", "npm:1.3.0"]\
         ],\
         "linkType": "HARD"\
       }]\
@@ -10594,7 +10594,7 @@ const RAW_RUNTIME_STATE =
           ["postcss", "npm:8.5.28"],\
           ["nanoid", "npm:3.3.19"],\
           ["picocolors", "npm:1.1.1"],\
-          ["source-map-js", "npm:1.2.1"]\
+          ["source-map-js", "npm:1.3.0"]\
         ],\
         "linkType": "HARD"\
       }]\
@@ -11358,7 +11358,7 @@ const RAW_RUNTIME_STATE =
           ["sass", "npm:1.70.0"],\
           ["chokidar", "npm:3.5.3"],\
           ["immutable", "npm:4.3.9"],\
-          ["source-map-js", "npm:1.0.2"]\
+          ["source-map-js", "npm:1.3.0"]\
         ],\
         "linkType": "HARD"\
       }]\
@@ -11553,17 +11553,10 @@ const RAW_RUNTIME_STATE =
       }]\
     ]],\
     ["source-map-js", [\
-      ["npm:1.0.2", {\
-        "packageLocation": "./.yarn/cache/source-map-js-npm-1.0.2-ee4f9f9b30-32f2dfd1e9.zip/node_modules/source-map-js/",\
+      ["npm:1.3.0", {\
+        "packageLocation": "./.yarn/cache/source-map-js-npm-1.3.0-4d9ef193cc-c74634dba9.zip/node_modules/source-map-js/",\
         "packageDependencies": [\
-          ["source-map-js", "npm:1.0.2"]\
-        ],\
-        "linkType": "HARD"\
-      }],\
-      ["npm:1.2.1", {\
-        "packageLocation": "./.yarn/cache/source-map-js-npm-1.2.1-b9a47d7e1a-7bda1fc4c1.zip/node_modules/source-map-js/",\
-        "packageDependencies": [\
-          ["source-map-js", "npm:1.2.1"]\
+          ["source-map-js", "npm:1.3.0"]\
         ],\
         "linkType": "HARD"\
       }]\
